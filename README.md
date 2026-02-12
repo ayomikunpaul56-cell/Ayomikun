@@ -1,0 +1,2 @@
+# Ayomikun
+my first code
